@@ -32,7 +32,7 @@ We store coefficients lowest first: $a_0 + a_1x + \dots + a_dx^d \leftrightarrow
 
 > **Theorem.** Two polynomials of degree $\le k - 1$ that agree at $k$ distinct points are equal.
 
-Why: their difference has degree $\le k-1$ but $k$ roots, which only the zero polynomial can have over a field. Without the degree bound there are infinitely many fits (add any multiple of $\prod (x - x_i)$).
+Why: their difference has degree $\le k-1$ but $k$ roots, which only the zero polynomial can have over a field. Without the degree bound there are infinitely many fits (add any multiple of $`\prod (x - x_i)`$).
 
 ## Lagrange interpolation
 > **Formula (basis polynomials).** $L_i(x) = \prod_{j \ne i} \frac{x - x_j}{x_i - x_j}$, so $L_i(x_i) = 1$ and $L_i(x_j) = 0$ for $j \ne i$.

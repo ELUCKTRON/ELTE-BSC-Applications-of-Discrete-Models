@@ -82,6 +82,6 @@ SageMath tasks: keep an exact nested expression exact, build lists (powers, fact
 - `range`/slicing rules: stop excluded, `len(range(a,b)) = b - a`.
 - Digit extraction by repeated `divmod`; rebuilding by Horner.
 - Digit counting by division or `bit_length`, not `log`.
-- Schoolbook addition ($O(d)$) and multiplication ($O(d^2)$) with carries.
+- Schoolbook addition ($`O(d)`$) and multiplication ($`O(d^2)`$) with carries.
 - Binary exponentiation, $O(\log n)$ multiplications.
 - Testing with known values, edge cases, exhaustive small and random large inputs.

@@ -48,7 +48,7 @@ Tip: check $\gcd(a,n)$ first; a value above 1 is directly a factor.
 These numbers fool every coprime Fermat base, so repeating Fermat rounds is not a reliable test.
 
 ## Miller-Rabin
-> **Lemma.** Mod a prime, $x^2 \equiv 1$ only for $x \equiv \pm 1$ (since $p \mid (x-1)(x+1)$).
+> **Lemma.** Mod a prime, $x^2 \equiv 1$ only for $x \equiv \pm 1$ (since $`p \mid (x-1)(x+1)`$).
 
 Composite moduli can have other roots: $3^2 \equiv 1 \pmod 8$. Finding such a root proves $n$ composite.
 
